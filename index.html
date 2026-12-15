@@ -5,10 +5,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Botão Centralizado</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <main class="container">
-    <button type="button" class="red-button">Clique aqui</button>
+  <main class="page">
+    <section class="card" aria-labelledby="card-title">
+      <span class="badge">Frontend UI</span>
+      <h1 id="card-title" class="title">Ação Principal</h1>
+      <p class="subtitle">Interface minimalista com foco no botão centralizado.</p>
+
+      <div class="button-wrapper">
+        <button type="button" class="btn-red" id="actionButton">
+          <span class="btn-label">Clique aqui</span>
+          <svg class="btn-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+            <path fill-rule="evenodd" d="M3 10a.75.75 0 0 1 .75-.75h10.638L10.23 5.29a.75.75 0 1 1 1.04-1.08l5.5 5.25a.75.75 0 0 1 0 1.08l-5.5 5.25a.75.75 0 1 1-1.04-1.08l4.158-3.96H3.75A.75.75 0 0 1 3 10Z" clip-rule="evenodd" />
+          </svg>
+        </button>
+      </div>
+
+      <p class="feedback" id="feedback" aria-live="polite"></p>
+    </section>
   </main>
 </body>
 </html>
